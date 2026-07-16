@@ -1,0 +1,19 @@
+package javafundamentals;
+
+public class Floyds {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+while(args.length==0) {
+	System.out.println("please enter an integer number:");
+}
+for(int i=1;i<=args.length;i++) {
+	for(int j=1;j<=i;j++) {
+		System.out.print(" * ");
+		
+	}
+}
+
+	}
+
+}

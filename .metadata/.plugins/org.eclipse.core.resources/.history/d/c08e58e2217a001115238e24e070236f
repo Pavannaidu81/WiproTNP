@@ -1,0 +1,27 @@
+package oopsandinheritence;
+
+class TestBox {
+
+    int width, height, depth;
+
+ 
+    TestBox(int width, int height, int depth) {
+        this.width = width;
+        this.height = height;
+        this.depth = depth;
+    }
+
+   
+    int getVolume() {
+        return width * height * depth;
+    }
+}
+
+public class TestBox {
+    public static void main(String[] args) {
+
+        TestBox b = new TestBox(10, 5, 2);
+
+        System.out.println("Volume of Box = " + b.getVolume());
+    }
+}
