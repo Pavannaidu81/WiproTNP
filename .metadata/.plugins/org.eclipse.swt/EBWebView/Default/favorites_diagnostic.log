@@ -1,2 +1,31 @@
 2026-07-16 05:01:45.915: [INFO] OnDoneLoading sync enabled: 0
 2026-08-04 03:46:44.969: [INFO] OnDoneLoading sync enabled: 0
+2026-08-06 03:10:24.498: [INFO] CurrentProfilePath: B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-06 03:10:24.498: [INFO] Profiles total count: 1
+2026-08-06 03:10:24.499: [INFO] Profile: name=Profile 1 path=B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-08-04T03:47:38.520Z
+2026-08-06 03:10:24.499: [INFO] LastUsedProfileDir: B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-06 03:10:24.499: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-08-04T03:47:38.520Z
+2026-08-06 03:10:24.499: [INFO] OnDoneLoading sync enabled: 0
+2026-08-06 03:10:24.499: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-08-06 03:10:24.499: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-08-06 03:10:24.499: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-08-06 03:10:29.011: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-08-06 03:14:07.101: [INFO] CurrentProfilePath: B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-06 03:14:07.101: [INFO] Profiles total count: 1
+2026-08-06 03:14:07.101: [INFO] Profile: name=Profile 1 path=B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-08-04T03:47:38.520Z
+2026-08-06 03:14:07.101: [INFO] LastUsedProfileDir: B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-06 03:14:07.101: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-08-04T03:47:38.520Z
+2026-08-06 03:14:07.101: [INFO] OnDoneLoading sync enabled: 0
+2026-08-06 03:14:07.101: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-08-06 03:14:07.101: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-08-06 03:14:07.101: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-08-06 03:19:53.151: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-08-06 03:20:21.995: [INFO] CurrentProfilePath: B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-06 03:20:21.995: [INFO] Profiles total count: 1
+2026-08-06 03:20:21.995: [INFO] Profile: name=Profile 1 path=B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-08-04T03:47:38.520Z
+2026-08-06 03:20:21.995: [INFO] LastUsedProfileDir: B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-08-06 03:20:21.995: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=B:\wiproTNP\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-08-04T03:47:38.520Z
+2026-08-06 03:20:21.995: [INFO] OnDoneLoading sync enabled: 0
+2026-08-06 03:20:21.995: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-08-06 03:20:21.995: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-08-06 03:20:21.995: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
